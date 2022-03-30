@@ -1,1 +1,1 @@
-### Auteur : Bellec Corentin -- 2022
+### Auteur : Bellec Corentin -- 2022 License Apache 2.0
