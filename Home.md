@@ -1,2 +1,2 @@
 Welcome to the cuisine wiki!
-[ldsjdhd](test)
+[ldsjdhd](hello)
