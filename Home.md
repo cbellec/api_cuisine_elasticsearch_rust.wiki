@@ -1,10 +1,11 @@
 # Histoire
 
-Un jour, je regardais la télévision avec ma compagne quand soudain nos ventres ont crié famine, le problème quoi cuisiner avec les ingrédients que l'on a ? L'application a pour but de répondre à la question "mais qu'est qu'on va manger ce soir ?". 
+Il était aux environs de 20 h 30, ma compagne et moi-même étions tranquillement installés dans notre magnifique canapé (trop petit et inconfortable), totalement absorbés par l'écran de télévision. Les images d'un film d'action défilaient devant nos yeux quand soudainement, un grondement sourd et terrifiant résonna dans toute la pièce, synonyme d'une terrible nouvelle : nous avions faim ! Nous partîmes donc en quête de nourriture. Après un rapide inventaire de nos denrées alimentaires, l'éternelle question fût posée... Qu'allions-nous manger ?
+Cet évènement fit germer l'idée d'une application qui permettrait de trouver une recette de cuisine en fonction des aliments possédés.
 
 # Description
 
-Le produit prend la forme d'une API collaborative ou chacun peux y ajouter des recette de cuisine. cette API va communiquer avec une base de données. L'autre partie intéressante est que les utilisateurs pourront renseigné les produit qu'il ont chez eux et L’API trouvera la recette la plus pertinente. Il sera aussi possible de trier les recettes en fonction de différents critères, Végane, Végétarien etc.
+Le produit prend la forme d'une API collaborative où chacun peut y ajouter des recettes de cuisine. Cette API va communiquer avec une base de données. L'autre partie intéressante est que les utilisateurs pourront renseigner les produits qu'ils ont chez eux et L’API trouvera la recette la plus pertinente. Il sera aussi possible de trier les recettes en fonction de différents critères, Végan, Végétarien etc.
 
 # Stack technique
 
