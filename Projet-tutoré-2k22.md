@@ -10,3 +10,6 @@ Le produit prend la forme d'une API collaborative où chacun peut y ajouter des 
 # Stack technique
 
 La base de données choisie est [ElasticSearch](https://www.elastic.co/fr/), base de données d'indexation. La technologie d'ElasticSearch est interésente, car le but de l'application est de proposer des recettes en fonction d'un pool d'ingrédients que possède l'utilisateur.
+
+- L'API serait développé en Rust sequi me premettre de découvir se langage d'avenir
+- Les données de sortie de la base de données sera au format json
